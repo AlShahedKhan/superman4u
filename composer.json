@@ -1,0 +1,6 @@
+{
+    "require": {
+        "paytabscom/laravel_paytabs": "^1.9",
+        "xgenious-fundorex/paymentgateway": "^2.0"
+    }
+}
